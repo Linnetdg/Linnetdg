@@ -4,8 +4,8 @@ Estudiante de Ingeniería en Computación en el Centro Universitario de los Alto
 
 ---
 
-> 💻 Tecnologías e Intereses
-> * **Lenguajes de programación en aprendizaje:** Python, C++, HTML.
+### 💻 Tecnologías e Intereses
+* **Lenguajes de programación en aprendizaje:** Python, C++, HTML.
 * **Herramientas y entorno:** Visual Studio Code, GitHub, sistemas operativos Windows y Linux.
 * **Áreas de interés para especialización:** Desarrollo de software, diseño de videojuegos y aplicaciones de inteligencia artificial.
 
@@ -18,7 +18,7 @@ Estudiante de Ingeniería en Computación en el Centro Universitario de los Alto
 
 ---
 
-### 📫 Contacto
+### 📞 Contacto
 * **Correo electrónico:** (linnet.diaz7805@alumnos.udg.mx).
 * **LinkedIn:** (www.linkedin.com/in/linnet-diaz-gutierrez/).
 * **GitHub:** @Linnetdg  (https://github.com/linnetdg).
