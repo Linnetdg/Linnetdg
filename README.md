@@ -20,5 +20,5 @@ Estudiante de Ingeniería en Computación en el Centro Universitario de los Alto
 
 ### 📞 Contacto
 * **Correo electrónico:** linnet.diaz7805@alumnos.udg.mx.
-* **LinkedIn:** [Linnet Díaz Gutiérrez](www.linkedin.com/in/linnet-diaz-gutierrez/).
+* **LinkedIn:** [Linnet Díaz Gutiérrez](https://www.linkedin.com/in/linnet-diaz-gutierrez/).
 * **GitHub:** [@Linnetdg](https://github.com/linnetdg).
